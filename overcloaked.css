@@ -1,0 +1,48 @@
+body{
+    background-color:#131019;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+    height:90vh;
+    text-align:center;
+    font-family:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-style: normal;
+    font-weight: 300;
+    color:white;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+}
+.container h1{
+    font-size:90px;
+    margin-top:-30px;
+}
+.container p{
+    margin-top:-50px;
+}
+button{
+    padding: 20px 20px 20px 20px; 
+    box-shadow: 5px 5px 5px rgba(141, 148, 150, 0.18);
+    background-color: #131019;
+    color: white;
+    border:white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.button-area{
+    display:flex;
+    justify-content:right;
+    
+}
+#terms{
+    display:flex;
+    justify-content:center;
+    font-family:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-style: normal;
+    color:white;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    font-size:15px;
+    margin-top:-18px;
+}

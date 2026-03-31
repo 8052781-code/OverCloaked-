@@ -1,0 +1,26 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color:#131019;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.43);
+  width: 100%;
+  max-width: 400px;
+}
+button{
+    padding: 20px 20px 20px 20px; 
+    box-shadow: 5px 5px 5px rgba(141, 148, 150, 0.18);
+    background-color: #131019;
+    color: white;
+    border:white;
+    border-radius: 10px;
+    cursor: pointer;
+}
